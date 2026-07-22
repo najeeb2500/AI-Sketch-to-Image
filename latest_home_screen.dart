@@ -1,0 +1,2 @@
+"import 'dart:convert';\nimport 'dart:ui';\nimport 'package:cloud_firestore/cloud_firestore.dart';\nimport 'package:flutter/material.dart';\nimport 'package:signature/signature.dart';\nimport '../services/api_service.dart';\nimport 'result_screen.dart';\n\
+<truncated 20672 bytes>

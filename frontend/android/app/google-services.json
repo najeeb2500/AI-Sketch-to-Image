@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111379916880",
+    "project_id": "sketch-to-image-f805a",
+    "storage_bucket": "sketch-to-image-f805a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111379916880:android:56542c7f618f2964374955",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0gq5GZLfT4YBcXOByn_JRbsot6dhwbMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
